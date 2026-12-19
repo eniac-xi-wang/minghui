@@ -1,0 +1,261 @@
+﻿相对路径,类别,字节,SHA-256,使用许可及范围
+.gitattributes,仓库配置,8,705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da,MIT
+.gitignore,仓库配置,43,072e8bac00134c02eba574d991d8c1eca612d918f79c711b0ca234d0d90861c0,MIT
+CREDITS.html,网页与数据,3464,89d2178cb4e9cea377e0a58f1daeba39295a18e16442a3f2e8f4cc18dac27d98,模板或程序 MIT，创作内容 CC BY-NC-SA 4.0，原素材依各自许可
+CREDITS.md,开放范围与出处,2367,0bdf41b6a5cb6eac19a2e2aa0c68f76ea26c2a62d707b55028fcf573fb38b30c,第三方部分依来源许可
+LICENSE-MIT.txt,程序与代码许可,1085,d875108c42a89e9629f1382d8d88b73999e446fb460aa3dc5ca6c40acea46d56,MIT
+LICENSE.html,网页与数据,3406,159a87008dfa73f546861f742164eac76f0545e045d66a7cffa0dc407c92009f,模板或程序 MIT，创作内容 CC BY-NC-SA 4.0，原素材依各自许可
+LICENSE.md,开放范围与出处,2514,c204e0571ad79afc93fac4003b1029cc51e23bd4f2174c3a91744f99377c3db1,第三方部分依来源许可
+README.md,创作与说明,6150,c286a3041c10b97494a0c7ddd1703720ab3ab0b8870bfd2f31518d06cbb7b91f,原创部分 CC BY-NC-SA 4.0，第三方部分及标识使用见 LICENSE.md
+assets/art/concept-1.jpg,美术与视觉设计,529836,41014bee791284ba4d242df7ea638498930d8b30c1b5f20c98fc6b904fc3da57,原创部分 CC BY-NC-SA 4.0，第三方部分及标识使用见 LICENSE.md
+assets/art/concept-2.jpg,美术与视觉设计,578821,d6a3faac2e56cd7b17c54973933c8b6f5ef4763360633cb562c922d00b7399a1,原创部分 CC BY-NC-SA 4.0，第三方部分及标识使用见 LICENSE.md
+assets/art/concept-3.jpg,美术与视觉设计,419346,0b59b8025366bb4b2b871a4fbe622c2dcee1b3aff5a37f872341a21e862e721f,原创部分 CC BY-NC-SA 4.0，第三方部分及标识使用见 LICENSE.md
+assets/art/concept-4.jpg,美术与视觉设计,508914,580e8682dc91de0ade6c4f5daef69956cb980f6d670d7d69f76be8825321c616,原创部分 CC BY-NC-SA 4.0，第三方部分及标识使用见 LICENSE.md
+assets/art/concept-5.jpg,美术与视觉设计,300231,20c2c91ba3d8534f7581e72b53dac764f6b53fc7d5277dc8f9a528cde771fdae,原创部分 CC BY-NC-SA 4.0，第三方部分及标识使用见 LICENSE.md
+assets/art/copper-tally.jpg,美术与视觉设计,132809,f55750769a5c23e7c147aedd4ec0c021c40279fd0ad0fd0721436401e8ce63c1,原创部分 CC BY-NC-SA 4.0，第三方部分及标识使用见 LICENSE.md
+assets/art/glass-seals.jpg,美术与视觉设计,608071,989259a1a6c3fb814912fcf8363457d0e5d0372df38e069515d4fe541b3e5b1b,原创部分 CC BY-NC-SA 4.0，第三方部分及标识使用见 LICENSE.md
+assets/art/homeward.jpg,美术与视觉设计,255545,8fbb54bc2aaac917739f337b0ad266d4b886d7dbcd641f08daab28bf68818b9c,原创部分 CC BY-NC-SA 4.0，第三方部分及标识使用见 LICENSE.md
+assets/art/punches.jpg,美术与视觉设计,130792,066f707b013c5ff0d558b102658782b72880a8b158fef58f99f47796dfe08f2e,原创部分 CC BY-NC-SA 4.0，第三方部分及标识使用见 LICENSE.md
+assets/art/shuo-head.jpg,美术与视觉设计,202039,304f95c98b6b2fa35f00ecda1e10e13870692f541f8bc55ab650abb40c802090,原创部分 CC BY-NC-SA 4.0，第三方部分及标识使用见 LICENSE.md
+assets/art/shuo.jpg,美术与视觉设计,144545,52e16a8ead6c4374aca560eb68f4671bc496796c0417285d6bcaea38c9aee671,原创部分 CC BY-NC-SA 4.0，第三方部分及标识使用见 LICENSE.md
+assets/art/wang-head.jpg,美术与视觉设计,155498,04f1f7e223bb71838515f97dc216d40c85b28a86cc061f5e8ce581a31a98795d,原创部分 CC BY-NC-SA 4.0，第三方部分及标识使用见 LICENSE.md
+assets/art/wang.jpg,美术与视觉设计,98647,071224d8df1300d42ec21d2a5895de9d33ce098458970530c66de553484bcc0e,原创部分 CC BY-NC-SA 4.0，第三方部分及标识使用见 LICENSE.md
+assets/data.js,网页与数据,20880,3f0e1c8df2f39759c70950dc5f13a2153561fadb43b85cc7335d58160aae195d,模板或程序 MIT，创作内容 CC BY-NC-SA 4.0，原素材依各自许可
+assets/layers/Atlas-camera.jpg,白模与渲染,253563,a21483ab21ec491b081407e987ceb0c5b2a17ea54eb39d4e7205daa46c202083,原创部分 CC BY-NC-SA 4.0，第三方部分及标识使用见 LICENSE.md
+assets/layers/Atlas-model.jpg,白模与渲染,399419,69711dd60e8dc803896b557238167927de8e98d922eb2d9db31d2aeda8b29614,原创部分 CC BY-NC-SA 4.0，第三方部分及标识使用见 LICENSE.md
+assets/layers/Atlas-z.jpg,白模与渲染,74126,28975bd2e6d89335240df102d6c7948e3e16b956628f47be8040a8d9f6d537c3,原创部分 CC BY-NC-SA 4.0，第三方部分及标识使用见 LICENSE.md
+assets/layers/Chute-camera.jpg,白模与渲染,69940,e5c8556ec6eb1e806bd6f30e7e2a0c4fc7f2b589a908ca4a7a6e09a9a7df8fba,原创部分 CC BY-NC-SA 4.0，第三方部分及标识使用见 LICENSE.md
+assets/layers/Chute-model.jpg,白模与渲染,80503,5a47aa8810f93596d65f1e56aa23b1507a56f488fda211b7ec62e75f6f2f6539,原创部分 CC BY-NC-SA 4.0，第三方部分及标识使用见 LICENSE.md
+assets/layers/Chute-z.jpg,白模与渲染,22454,aef6b6b8fa50abce56952543f35c218d3c1a8f3d1b4515da85af880947b43332,原创部分 CC BY-NC-SA 4.0，第三方部分及标识使用见 LICENSE.md
+assets/layers/Crown-camera.jpg,白模与渲染,252375,46ec23c043f44afebd7f53e248eadcdc457e9689083197d44259e3a1c856f0d2,原创部分 CC BY-NC-SA 4.0，第三方部分及标识使用见 LICENSE.md
+assets/layers/Crown-model.jpg,白模与渲染,159132,bd342a4cae825fb911e019f05aa4c0a9aacec3a97341314d7fd0dae0bcfde52e,原创部分 CC BY-NC-SA 4.0，第三方部分及标识使用见 LICENSE.md
+assets/layers/Crown-z.jpg,白模与渲染,74655,70957fd77f827b43675e3c23c2790b2ab0f6530fe472c5aa916d3f3941bd1377,原创部分 CC BY-NC-SA 4.0，第三方部分及标识使用见 LICENSE.md
+assets/layers/Drifter-camera.jpg,白模与渲染,96649,c9f237acf29b76ac3d128fc84ab81b3b1731476c8a00ace824371353a7569d91,原创部分 CC BY-NC-SA 4.0，第三方部分及标识使用见 LICENSE.md
+assets/layers/Drifter-model.jpg,白模与渲染,84291,59dc399c7e5ba2bd559b5d7fbfed5cb11fac65c43f1d7a69dcd31cea9614a5a4,原创部分 CC BY-NC-SA 4.0，第三方部分及标识使用见 LICENSE.md
+assets/layers/Drifter-z.jpg,白模与渲染,23193,4aadf009d4f3ab3d339e04c45d3985221fcccd0721a5d0359f16805ceaa7fb17,原创部分 CC BY-NC-SA 4.0，第三方部分及标识使用见 LICENSE.md
+assets/layers/Forum-camera.jpg,白模与渲染,329452,26f4010e55105e7bdbc3645813dfa696fbbfa1940ad8877032465dd4626493ba,原创部分 CC BY-NC-SA 4.0，第三方部分及标识使用见 LICENSE.md
+assets/layers/Forum-model.jpg,白模与渲染,113086,38cc453e7a745b3bfc83638da2d2b29a5e5820d2433af8cde21aa0807e39c98d,原创部分 CC BY-NC-SA 4.0，第三方部分及标识使用见 LICENSE.md
+assets/layers/Forum-z.jpg,白模与渲染,19395,aed37f20e3a622c653a138cf57acce8643c293c47080f772874144aa46a69357,原创部分 CC BY-NC-SA 4.0，第三方部分及标识使用见 LICENSE.md
+assets/layers/Founders-camera.jpg,白模与渲染,232391,8b700653a6cccfa48916ef03a83ecc1fa5ad8264be100a16bf13ce695ded4297,原创部分 CC BY-NC-SA 4.0，第三方部分及标识使用见 LICENSE.md
+assets/layers/Founders-model.jpg,白模与渲染,246157,9c34e9685dfff0c4b88f466ccb896320035ae2a3e6e573ef052937825759802f,原创部分 CC BY-NC-SA 4.0，第三方部分及标识使用见 LICENSE.md
+assets/layers/Founders-z.jpg,白模与渲染,89841,6f07421917403dbf7b0b2efe87b15c6a9f66ad6ba72ab146d5e3b09b2ec251fd,原创部分 CC BY-NC-SA 4.0，第三方部分及标识使用见 LICENSE.md
+assets/layers/Frost-camera.jpg,白模与渲染,131234,9fbfd8d33d4c2db9f673443d5ee121a0645ffe38bdbeea01c88f1d4d2ba5d9fc,原创部分 CC BY-NC-SA 4.0，第三方部分及标识使用见 LICENSE.md
+assets/layers/Frost-model.jpg,白模与渲染,126990,aaf29098e01917f1cd447e725d298657cc169d7cf7467ab3fe858ddc2dc937f8,原创部分 CC BY-NC-SA 4.0，第三方部分及标识使用见 LICENSE.md
+assets/layers/Frost-z.jpg,白模与渲染,89443,52d1b8e02301e0913bb9a83dac10d2e6cd671c7cc0b4293ab7fefc6a0d88d0b9,原创部分 CC BY-NC-SA 4.0，第三方部分及标识使用见 LICENSE.md
+assets/layers/Impact-camera.jpg,白模与渲染,238864,cb20eaa54a4e8ae57e48e81661c21195f177ce306db1293ab07b55d613c3e8ec,原创部分 CC BY-NC-SA 4.0，第三方部分及标识使用见 LICENSE.md
+assets/layers/Impact-model.jpg,白模与渲染,261535,b411a769b28a268f88f8c1b7645ff92df2d32b1c51f24f4860618c62e3b047a0,原创部分 CC BY-NC-SA 4.0，第三方部分及标识使用见 LICENSE.md
+assets/layers/Impact-z.jpg,白模与渲染,44859,193fc8f51a7c47940c07af9364403133570e7b063ce34f51c601e55adbf376d6,原创部分 CC BY-NC-SA 4.0，第三方部分及标识使用见 LICENSE.md
+assets/layers/Latch-camera.jpg,白模与渲染,158393,9d5f65c41130423fd3856ccd6b9d2f25ccd9e53a5c11239710625ff1fa67ecac,原创部分 CC BY-NC-SA 4.0，第三方部分及标识使用见 LICENSE.md
+assets/layers/Latch-model.jpg,白模与渲染,96117,794db3e9d78665d44b098fec2ec467707e6e4219b21cbed66f997baae8802a6c,原创部分 CC BY-NC-SA 4.0，第三方部分及标识使用见 LICENSE.md
+assets/layers/Latch-z.jpg,白模与渲染,24791,a0ed2dcc97361cfd1db3ed6a5383fdb344c07d8a275984577455ac1bebbf0957,原创部分 CC BY-NC-SA 4.0，第三方部分及标识使用见 LICENSE.md
+assets/layers/Slag-camera.jpg,白模与渲染,225616,51e3dbed58dcb2d2542792f7d8bf323bb4fe13c2dac61274ac8658b8bea8a829,原创部分 CC BY-NC-SA 4.0，第三方部分及标识使用见 LICENSE.md
+assets/layers/Slag-model.jpg,白模与渲染,321252,4d6588ec4f7dc8b03a8a7e4adf1ce228ed1b357ce9ad47501a12779754d8d9c0,原创部分 CC BY-NC-SA 4.0，第三方部分及标识使用见 LICENSE.md
+assets/layers/Slag-z.jpg,白模与渲染,52058,5d630eef733958b55f3df68c18498604a60a32eaaadbca64f9079b470afbc725,原创部分 CC BY-NC-SA 4.0，第三方部分及标识使用见 LICENSE.md
+assets/layers/Transit-camera.jpg,白模与渲染,173196,9dc7c3f7033f02f3c7895030cc0b234a6ca886cf450d050346285367237dee85,原创部分 CC BY-NC-SA 4.0，第三方部分及标识使用见 LICENSE.md
+assets/layers/Transit-model.jpg,白模与渲染,225965,8d17f1a67f73c024f20fcd20afb14c60052b786610fc2fdf350db394ac4dbc62,原创部分 CC BY-NC-SA 4.0，第三方部分及标识使用见 LICENSE.md
+assets/layers/Transit-z.jpg,白模与渲染,59298,ed918a497313d36cfc5391148b05dec3bc39eaf59bbeb35507ba92896bae02ad,原创部分 CC BY-NC-SA 4.0，第三方部分及标识使用见 LICENSE.md
+assets/layers/Wick-camera.jpg,白模与渲染,50103,49f181f04eee0033a0cecac332e3ae3401c681e457cd0fcf9433149b5e58442f,原创部分 CC BY-NC-SA 4.0，第三方部分及标识使用见 LICENSE.md
+assets/layers/Wick-model.jpg,白模与渲染,28130,d552e6cb4a1f2639d3a02ea0ec4e819ce1dd5e6a45e292f535eee8008ea78f9b,原创部分 CC BY-NC-SA 4.0，第三方部分及标识使用见 LICENSE.md
+assets/layers/Wick-z.jpg,白模与渲染,11986,d5884b9fa5a0bf3e1048cec0b242d60a832c10fe392d9d1f9b78139184888a5e,原创部分 CC BY-NC-SA 4.0，第三方部分及标识使用见 LICENSE.md
+assets/mark.svg,美术与视觉设计,2076,83d045fdfe06fbcd7626e62e9fef4f7487aa1be06e051b2862d3fb875b2bb1b1,原创部分 CC BY-NC-SA 4.0，第三方部分及标识使用见 LICENSE.md
+assets/moon.svg,美术与视觉设计,1119,d4f1059eb5b5177bdb75da7c7bba43e52b608d5b6b19d1cedf8a7f1bcea9c99c,原创部分 CC BY-NC-SA 4.0，第三方部分及标识使用见 LICENSE.md
+assets/ost/1M0.mp3,器乐版,285018,085ef9b5f4e9318bd6a51f0f7d7ae55fef4c07baf885e3b6b4f1d19683b6c4ee,原创部分 CC BY-NC-SA 4.0，古琴采样 CC BY 4.0，详见 CREDITS.md
+assets/ost/1M1.mp3,器乐版,1427229,66a7c9906731f6c0517e0b07ca8ee9b844f1d04d5903b142a47486b0faf81312,原创部分 CC BY-NC-SA 4.0，古琴采样 CC BY 4.0，详见 CREDITS.md
+assets/ost/1M2.mp3,器乐版,611616,1f89a1e801070d20046aef08a06e43ed109385446cb11e8c99d215fcf8702642,原创部分 CC BY-NC-SA 4.0，古琴采样 CC BY 4.0，详见 CREDITS.md
+assets/ost/2M1.mp3,器乐版,634650,6bb5af53c26039e871224d1cd1910acfc83648cdabc6fa6ce23d459f55300939,原创部分 CC BY-NC-SA 4.0，古琴采样 CC BY 4.0，详见 CREDITS.md
+assets/ost/2M2.mp3,器乐版,456666,7e422db7ad07a87fa8a357579ea308cfa4647c0634cef85ec62b1769950d2ead,原创部分 CC BY-NC-SA 4.0，古琴采样 CC BY 4.0，详见 CREDITS.md
+assets/ost/2M3.mp3,器乐版,480291,0f9086d3eba219f4d9260ff8c8cb0529a17baabcde2b5b60a177fed78e22a659,原创部分 CC BY-NC-SA 4.0，古琴采样 CC BY 4.0，详见 CREDITS.md
+assets/ost/3M1.mp3,器乐版,809760,8dee4eebb90b746394a49f32afdadd28faf56b4e48fb222e579546cbd08b0d00,原创部分 CC BY-NC-SA 4.0，古琴采样 CC BY 4.0，详见 CREDITS.md
+assets/ost/3M2.mp3,器乐版,386400,2e1581fc4ea005b9ee58374e6fc204b84f340490668ba46db0c243e4580f3ca6,原创部分 CC BY-NC-SA 4.0，古琴采样 CC BY 4.0，详见 CREDITS.md
+assets/ost/3M3.mp3,器乐版,457827,71709bbebdb6362d975938d319320837b8a33cda539366d48b1045afc8c933de,原创部分 CC BY-NC-SA 4.0，古琴采样 CC BY 4.0，详见 CREDITS.md
+assets/ost/4M1.mp3,器乐版,320731,15ba7e2201ae8aa9918e9b225fb8725f3873aff2273cfe2a6502ed579ba969c4,原创部分 CC BY-NC-SA 4.0，古琴采样 CC BY 4.0，详见 CREDITS.md
+assets/ost/4M2.mp3,器乐版,602395,03be0a0bd0abb73a27b5e43f8dba364aec1e7615d211cbaa103f8df640baced3,原创部分 CC BY-NC-SA 4.0，古琴采样 CC BY 4.0，详见 CREDITS.md
+assets/ost/5M1.mp3,器乐版,462427,6034c91aa51e58340d285297ac7ac49f3765e1f7b7472b9b06a62677f320492a,原创部分 CC BY-NC-SA 4.0，古琴采样 CC BY 4.0，详见 CREDITS.md
+assets/ost/5M2.mp3,器乐版,668635,0183d0f60d5715c9eb11c3d9677e6025fa251494045b2d3d8bd1b17d5e12120b,原创部分 CC BY-NC-SA 4.0，古琴采样 CC BY 4.0，详见 CREDITS.md
+assets/site.css,程序与代码许可,16671,9856df07194ce1f052ef0296a8f015fd93fc1069f47674d8a1c110bc6577ac73,MIT
+assets/site.js,程序与代码许可,7487,0fc73802fea6da59193f37a67bd4f822d3a2e5bc8073583a35df6e5eba077f63,MIT
+assets/title.jpg,创作与说明,238461,6375ea81c8205e24c0256df9a828f7a2095dc28ddb77b5da4ff03c703380c0d5,原创部分 CC BY-NC-SA 4.0，第三方部分及标识使用见 LICENSE.md
+index.html,网页与数据,9762,4d0bbb38084647d76d6ebbdf15f972f6bcde36a52b81a198421b311e707ce44c,模板或程序 MIT，创作内容 CC BY-NC-SA 4.0，原素材依各自许可
+models/README.html,网页与数据,4959,c9343e63022db842f9f9630305d5848a65c85b9dd5fc1fca93479ad36ec6a457,模板或程序 MIT，创作内容 CC BY-NC-SA 4.0，原素材依各自许可
+models/README.md,三维索引与预览,3053,2ede12945f8ff88e15e2802c4bb2ce7ca26917a7df85b479087dccffb0e493be,原创部分 CC BY-NC-SA 4.0，第三方部分及标识使用见 LICENSE.md
+models/RIGHTS.html,网页与数据,1870,ebad8e289861ca5e2dc37cdae577191f6daaa6ac3ff2ff77e9fd5c393c092c9a,模板或程序 MIT，创作内容 CC BY-NC-SA 4.0，原素材依各自许可
+models/RIGHTS.md,开放范围与出处,1111,cee4ad1abd4b30bce7d433fb4e2fc96b4b857a71c19d79f930e6f2ebbbcc4bea,第三方部分依来源许可
+models/SHA256SUMS,三维索引与预览,686,cba84a4ecaa1fa35e232204d76241cabfcdc041ffc2e7372925488d174cc4dd7,原创部分 CC BY-NC-SA 4.0，第三方部分及标识使用见 LICENSE.md
+models/SOURCES.csv,开放范围与出处,2292,5072cf6259ce7cbde340f20a09326ac3909cf089f03c4af5b5c46a7f8d9d5fe4,第三方部分依来源许可
+models/models.csv,三维索引与预览,1061,f62eb3094f9f0ce7e26074bc12423123ea9b30029901f9bed2c6c0c8182e45eb,原创部分 CC BY-NC-SA 4.0，第三方部分及标识使用见 LICENSE.md
+models/preview/Anchor.png,三维索引与预览,841939,a320d4923617afef0d42cc85c3f66bf09f08c9fbf02db18d637e0d464bb65cee,原创部分 CC BY-NC-SA 4.0，第三方部分及标识使用见 LICENSE.md
+models/preview/Armillary.png,三维索引与预览,761065,4129718c32a05eb50193184b463bb8fa501d895221c5e24b7f234470b9f8c481,原创部分 CC BY-NC-SA 4.0，第三方部分及标识使用见 LICENSE.md
+models/preview/Gonggong-09.png,三维索引与预览,1049498,3defd3fe5a24d6faa7ab594277a46f5b8dc0d513ba5a3c12166dbb1ff27f378d,原创部分 CC BY-NC-SA 4.0，第三方部分及标识使用见 LICENSE.md
+models/preview/K07.png,三维索引与预览,1019201,735ed5c8d7cb3405ebb87fe29661bea36c1d0d43a1395e05605b0157ae8af81d,原创部分 CC BY-NC-SA 4.0，第三方部分及标识使用见 LICENSE.md
+models/preview/Lamp.png,三维索引与预览,670014,e716d07e8e236bda58dca52786e69892cf1bb5bd1faa682ddb379c2dbf0f6da8,原创部分 CC BY-NC-SA 4.0，第三方部分及标识使用见 LICENSE.md
+models/preview/Relay.png,三维索引与预览,792404,ab8f48a49e61727b913911e6a1deb8abff680aed21a7319e6e0b4278961a4e6c,原创部分 CC BY-NC-SA 4.0，第三方部分及标识使用见 LICENSE.md
+models/preview/Seals.png,三维索引与预览,841951,1246daa7e94494958fced09df3e1b7dea6c38f439872fa6f9828262430d4e9aa,原创部分 CC BY-NC-SA 4.0，第三方部分及标识使用见 LICENSE.md
+models/scenes.csv,三维索引与预览,15484,b6335707279b4ac7c3a2b2ee5fab8bb8a66e66631cae61404065cd39ef827f4f,原创部分 CC BY-NC-SA 4.0，第三方部分及标识使用见 LICENSE.md
+使用指南.html,网页与数据,6380,a534a4dd84e2a0d603a6b7f220a6a66befce4688622e379b33cc5e955f276bb2,模板或程序 MIT，创作内容 CC BY-NC-SA 4.0，原素材依各自许可
+使用指南.md,创作与说明,4005,cdc9846227003b1adf915b7e7a2f82bc8502ec49e89e6b2732ee1d622fad9906,原创部分 CC BY-NC-SA 4.0，第三方部分及标识使用见 LICENSE.md
+创作资料/乐谱/arrangements/1M0.json,配乐与编配,3600,651ee33b9fa050c2d92b95242307921fcdd6ddb05418eb5d0ed45b7ed083c6ef,CC BY-NC-SA 4.0
+创作资料/乐谱/arrangements/1M1.json,配乐与编配,163676,d2bb6661fc0d9e3a35a624f1984045d7d2394bff910436e98739cd326cde6ea4,CC BY-NC-SA 4.0
+创作资料/乐谱/arrangements/1M2.json,配乐与编配,24453,c162d23914c5990ee48a1968486ae4940b3fa4bbfb53eca44025a17473224a12,CC BY-NC-SA 4.0
+创作资料/乐谱/arrangements/2M1.json,配乐与编配,84292,34e35816bea16659d3b10e8315795c535d63e4e1aef190eac3ecd0bcd25c8f1f,CC BY-NC-SA 4.0
+创作资料/乐谱/arrangements/2M2.json,配乐与编配,61054,6287fa6eea771078dbf02fa625925e799be3e873e35c652632a1e08ed2904310,CC BY-NC-SA 4.0
+创作资料/乐谱/arrangements/2M3.json,配乐与编配,68263,7784a0cb1f1be9d3749e0b1bc9c7c7732f2c2f559b4a6087e9d3d26b5454582d,CC BY-NC-SA 4.0
+创作资料/乐谱/arrangements/3M1.json,配乐与编配,32260,47fca8908c8af55ee9643b258aab8ab9a9f3de642925a97bb66fd9976850b408,CC BY-NC-SA 4.0
+创作资料/乐谱/arrangements/3M2.json,配乐与编配,16782,696b9a9e1ad029405c2cbec5cf8b7912ba464d13289d5713cc199645129c596b,CC BY-NC-SA 4.0
+创作资料/乐谱/arrangements/3M3.json,配乐与编配,32592,4ab34528ac9baaab882236ccb31f53072f7ebcb0693887bae09c2315d6f14b5e,CC BY-NC-SA 4.0
+创作资料/乐谱/arrangements/4M1.json,配乐与编配,10217,66b32ca5f724ac3e56ccae736fb520bd9071b1fcf23c3ef5737a8411daa92523,CC BY-NC-SA 4.0
+创作资料/乐谱/arrangements/4M2.json,配乐与编配,22958,a18418f0349daa2fdc89712a8429204c1539b73f699dc351873fbda55b980d66,CC BY-NC-SA 4.0
+创作资料/乐谱/arrangements/5M1.json,配乐与编配,2377,3cbcde905b535d4b8944841b687d602de2fa26c0160aa9827d8b1cf777233371,CC BY-NC-SA 4.0
+创作资料/乐谱/arrangements/5M2.json,配乐与编配,56949,c283f334f8ad7d5d4efc2768f4ce628d393b39e4b92aaaa6b94482e1408a3d2f,CC BY-NC-SA 4.0
+创作资料/乐谱/charts/1M0.mid,配乐与编配,1043,22dfcb62ad3f0f67942e84a12de90e2d1d219167964e6b461f2955c47063abdd,CC BY-NC-SA 4.0
+创作资料/乐谱/charts/1M1.mid,配乐与编配,29831,23af1502643df8962d8f19c0baa1c97a253b9082d9fd01bea91377a75b7f33de,CC BY-NC-SA 4.0
+创作资料/乐谱/charts/1M2.mid,配乐与编配,4754,71df3e1c43201aec201f8933a2a3a25b34ee2ba00ccc2206aa6cde0e579e5a7e,CC BY-NC-SA 4.0
+创作资料/乐谱/charts/2M1.mid,配乐与编配,14210,921e6e7c0519ca3cf1900207bdea8154824104c2bc850c276c26ce922f75fe0c,CC BY-NC-SA 4.0
+创作资料/乐谱/charts/2M2.mid,配乐与编配,10109,96aac200ee13bbfd1d578f93e4f9ab4a5768c47aa461b03ffbf36406c48afc65,CC BY-NC-SA 4.0
+创作资料/乐谱/charts/2M3.mid,配乐与编配,6474,88b116035c2bc24b6151db863a0aa2404262015e807e5153fa569d7b72fd460b,CC BY-NC-SA 4.0
+创作资料/乐谱/charts/3M1.mid,配乐与编配,12091,37aad832bf800b08e676f0531d05292a92e45249218f3e9d4f8adedc0c3d54ed,CC BY-NC-SA 4.0
+创作资料/乐谱/charts/3M2.mid,配乐与编配,5087,db1a829292fe97f692c3dadb22eef4144127d0a1a91c4a179b2c9e4036ed1adb,CC BY-NC-SA 4.0
+创作资料/乐谱/charts/3M3.mid,配乐与编配,8766,69035628df42b66f562e715e9bc6cf18bb4bf69e154727caf8d0de8f67857201,CC BY-NC-SA 4.0
+创作资料/乐谱/charts/4M1.mid,配乐与编配,5065,9398e4a0b40c9b17a3f0acdaeb7524490f4a28f0071593636d61d95d00023aee,CC BY-NC-SA 4.0
+创作资料/乐谱/charts/4M2.mid,配乐与编配,13077,8fec190653d297d9d2fc908ce007605a57fa036d0a3ecb23f9c676d837be75c1,CC BY-NC-SA 4.0
+创作资料/乐谱/charts/5M1.mid,配乐与编配,400,a3d2256806e4327584c2e1faf2e5fa090a949697fab7cf6a21d3596b1f9a2446,CC BY-NC-SA 4.0
+创作资料/乐谱/charts/5M2.mid,配乐与编配,12998,48ccee4c898c8511e0c985e341cda17d971ba4bcf1e7e7f949e3d814ad8d62ff,CC BY-NC-SA 4.0
+创作资料/乐谱/唱片说明.html,网页与数据,7530,e26397a391e9803d46eb66f738ce4b2596b8099ea6773a52d8eca6275e42788c,模板或程序 MIT，创作内容 CC BY-NC-SA 4.0，原素材依各自许可
+创作资料/乐谱/唱片说明.md,配乐与编配,5149,be001c07ac143ff3bfb57f80f9aee978691f81f8c73bcb6bacda46b481a21643,CC BY-NC-SA 4.0
+创作资料/乐谱/器乐版曲目.csv,配乐与编配,745,d6bb028143cfd2fa43f35817e32cf8d54c985dd318edc4661377c1563f93b6fa,CC BY-NC-SA 4.0
+创作资料/乐谱/曲目.csv,配乐与编配,803,ae285574f60c7b1cb1c0904d12e458df06cf18ad851dd1bffe3dc8e10a5f8fb5,CC BY-NC-SA 4.0
+创作资料/乐谱/终版配乐入出点.csv,配乐与编配,3162,82c6488fe1fa29e3c425028214383b1de1a359de9e2f211fdf55506f7d909c5d,CC BY-NC-SA 4.0
+创作资料/刻字/字模清单.csv,设备字模,11247,749bf4b7c768587e1f5345a744ddc42075d8b19b8fac2d45f30e7d006a2a143e,CC BY-NC-SA 4.0
+创作资料/刻字/笔画.json,设备字模,6265,7a72a8ca716628474091973592f392c511a1dcd6c532ede6679f22ea84e2894d,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/K07.png,设备字模,31564,bb87994419e64a7dd10a305d00a129b994e54e50947abec4a404e723ce1c1c76,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/K07n.png,设备字模,9940,a7786862d56531a9273859206cba1600f3a0ac38c89d3f9412796ccc609f8ecc,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/P9.png,设备字模,12203,fb7d9d46b0b07551dceb8141d9be1258b23845948d1d478bc864bc7009390c45,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/ab.png,设备字模,8586,ff7792d8565c82f51c858e97e924028e69c99c3d99f53a3934423a1f5e4ec8e5,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/analog.png,设备字模,30701,df3fd9b494f8c1b9d0ea6cd962e898005771c22638c5774ce73eb256905b5a92,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/arc.png,设备字模,9511,5314f27d6f0028fa385ea2b3d748a2487ade86e2d7bda9a3c38ebe42fb6cd579,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/azimuth.png,设备字模,20991,6c97892d8c4a925a3bc31265e5cd1c56bffd02e45c5ee2216cf886dd5c4b9cdd,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/bolt.png,设备字模,19652,c1b79b54abc9f7b8cd68b6f159a94bd9922a4b7d482b4277ca36aa60f8cdf2ff,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/booth.png,设备字模,24695,6e4312e157c3e302f928bec0fe8b083d1034b1f3e9d381e53dc9d1e50be961d7,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/cal.png,设备字模,14539,1cb7e861c1fb9bfba07238a5f5861ff8b8460626d8684ea30e20779e106b8910,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/cargo.png,设备字模,18090,18c7539d28937b5839e74216045711a8b012bfdb8e0f8c1facb93c604b803f30,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/compass.png,设备字模,17073,d72c9c6f6ab2620955a8b97fa55187235e54d09e7a663edbdbf6ffd3bfae1035,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/crt.png,设备字模,26149,fc310501832b23b511fe8a9d0174c04be8c8c3695ab07190262d9812dcbb3eca,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/dispatch.png,设备字模,29506,7a1bedb6608229a494d275529520191a1e683b44a81eccda49ba9f1967901752,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/doc.png,设备字模,14998,8967a57de7bf580d2270a98c6c79d93b48388cf04ba36b47e9209364513bd5b4,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/file.png,设备字模,25300,bf338f0b99dc9fb5cfc79e72935481b68a380db823755b24a2d9e379fc8b31a8,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/fork.png,设备字模,24845,b3d36408ce423f84ae131de034d72c7334f1d617ca525a2315873f3562592982,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/freq.png,设备字模,12111,09a9c6515ef9cd7eaa3796895298da7e2c93700073e5ecfa8fa8ab72618c6b16,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/g07.png,设备字模,42655,2c496d9e2522597775c4e7319d4011719922750e6ba1ab0e3fb94d7000c83a18,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/gain.png,设备字模,12235,8d8f7e8d68905719ca6fecdd093a0e0d17285c82e2e84417150cf98824c4a701,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/gain2.png,设备字模,12620,1c089f4305ce087e413bf6cf868b9a95d4c26bc9081b193555dd3130006767e9,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/gate.png,设备字模,21922,2b5cee2ab6ca97406d12311a7665a6eeb0bdef54d3c9c0b0db84497d58f2ba62,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/gong.png,设备字模,60786,319071b159e660185ed68873b9ead8854b9ff6c3ab32f006fb7b48e559dfadbd,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/gstate.png,设备字模,19244,78da3199a951448406e28debfc6f65cbe16800e505bfb5258c53fc15ceabf8a9,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/guide.png,设备字模,39712,f1e73ac5b783576932b91b0c6c32aefca5e3ae3d48aa0be53db29879f3d17d81,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/halt.png,设备字模,16968,d8b7d7cbb46ec966803e02c91a214dcd4f88907592f32e1cc9669fa2f64f8c20,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/high.png,设备字模,15749,a4df39e4988b2de8885ca92151c80e9c8227ed92a5ce36b1f1b6ac57b207649b,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/hm0.png,设备字模,2364,6798873de02f55c75d02a1824ef272e88637857b5a559b2dd9659018891628c5,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/hm12.png,设备字模,1257,20b8bd8d26ccf205fe9b602b7537e5b66ac9a4ab1682bc9d5cc075f5c9b767ce,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/hm16.png,设备字模,2089,6c5110e1d8539b5820f8dc960f90e523e94219025bf47f8f9f9cb77ba38f02db,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/hm20.png,设备字模,3012,104630b118410cf31f7567f72235bf9e872eb2f7d030d0b3138d4fafebb3fe7a,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/hm24.png,设备字模,2793,b6224c867059989f716352df8b0a67091596d4989ee3726319b9ed71042e6f77,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/hm4.png,设备字模,629,4c242193a89372900e8ea1b231813441a4424adb0ff6a11d2c8e23cd060470cf,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/hm8.png,设备字模,950,28a01f2c9a999e5bcbfdaf3f899ec256e8ecb63eb7fb4f3843a103d6210be509,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/hydra.png,设备字模,33434,9723bb4d3de4f2fdbe533bc3d62696c036bb1cdfcb9b764ad303e778bde2fe4d,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/in.png,设备字模,8121,f96e69394366ce0c878d4f467b87de9b166d564e04b86ed93357c0e95228955e,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/input.png,设备字模,8615,e9711528c72a8b417a0a7a56adfa7b01d6a7c709f335973615755263e1d26f47,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/jade.png,设备字模,29166,09158ec1fc06933935b440f8e02860388e0dd5338ab5da88446200d4652b928f,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/jade02.png,设备字模,25470,b03bd174c34879027f7c15daf445e09f0b82850d39df979c5cfb1e1e9c724da6,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/keystart.png,设备字模,25608,2cea9f0b1a19ba5cab782a2d71f504ef75fed1d67c5932b8ace51510677ed1f9,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/kilo.png,设备字模,19877,4fafcdbcca3689e2ef1316c4e6bc7850555d58c9c9ff09f17f0fbcfeb78965ee,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/lamp.png,设备字模,11198,2a2ff87f84220bcf4a7b82f3887be86e2b81c59f32bb3e3c3ba99d0cad321482,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/limit.png,设备字模,14424,9cbdf65a06994e61cca583119b2f6979f64bc08266b1483d3b0c0ccc620217e7,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/link.png,设备字模,26833,8db7585566e125e552580077e0a2f6dc8661b88f4ad540271e2d424190bb74d2,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/linked.png,设备字模,30663,512097251232b10e2259722258683339f8fb453c476e0fab4dcad41ad9a51e47,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/lout.png,设备字模,14428,f10600be4668f27ad091e168faecba50a48d694f3a99e26947c8f58c8cafc806,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/lpa.png,设备字模,12620,4a38dfb80ba63b2db8a35f1ab1de0474417a77111ffb19db83eeb937f768a54e,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/lunar.png,设备字模,11007,c87a034fe74ba192ffc9d0c81aee2bb7ed2b4438e39b6763ea841d6dc8d94514,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/lunarB.png,设备字模,9388,b7da3c8ffd16e60d27a419c5a5f48874e10a98b7af314730e7cd40e7c7d662a5,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/mass.png,设备字模,14290,39ca942d83b798e1a3aea8f4d8999883066ef4bf27312f5949f6eb416474fd78,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/meter.png,设备字模,12708,59b1c1f1ae4ee31dc3e33311c56c53aaaac655a7f392dffb5f6885338c4aacd9,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/mint.png,设备字模,12478,5417a699d897be78e6b8bb058370effc6f57cd1e4134163d802e2267629a06bd,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/mission.png,设备字模,18275,69e12d25789df346d043c2ed4df71513580a8231b232281a8eb3fca183746932,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/monitor.png,设备字模,14552,c13871b9c316db6116743203b858cac3b2db9a3d815f2ddea3a87152544514c4,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/mpa.png,设备字模,4659,9f969c7c97d71947b79d205e1aabba99d48cf41755f34dca82cfc9604bebab80,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/n431.png,设备字模,18269,0026274553d5e7ab5db7dbf18bf4654f24ffbcbb7875c84573e53dced72680cb,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/num00.png,设备字模,2764,ad3b6dce867ac65960a3849fa2671fd87d81cb69fecb262e81358d4af8ad08bc,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/num01.png,设备字模,3236,7876054a5a06782fe3409dc616198f567b99370d7d4f07a9797a00299f753abd,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/num02.png,设备字模,3087,89cb91d6254443fb4a9e1b3d54224671b5f9b2a7c6192d0f81760ddf57ceec4d,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/num03.png,设备字模,2014,1bf7707af6ebf8c57376e47f8df9778f686ade1e892ba89efb1e88c51424b156,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/num04.png,设备字模,3476,34ea6f7d3423ef7d65eee2af048bd621e881de9e6dfa79072b17f0b987bf61d9,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/num05.png,设备字模,3675,b42506fd833b779a1909444da12355c3af78a8351721652250bedf814ff80649,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/num06.png,设备字模,2923,bffea86b4f70325b90d8b2039521f7eaa9fbac749725115b99efe81755e1a473,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/num07.png,设备字模,3236,ae4b10e4a450cbedae295ca0ffb790473044e4bb7d9eb3c7a27452652cc4be3c,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/num08.png,设备字模,3551,2e93ea6933fb2256749e96b7c6f575076b642224c4cc01b8553b064649f90708,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/num09.png,设备字模,2818,65656cd74cce03b81fa7f19a3a37c6364c810b471b2e2948cd67e1628cadd00a,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/num10.png,设备字模,2673,339c1c66ee60a2ef27c4666dcb266a066b675e89b202752cd514c1d3bc0de6d0,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/num11.png,设备字模,2817,b0bc15ad03cb2fc2448a75ab7b390e750fb87f0b0877575a0ed5ed38f573fcb7,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/oct.png,设备字模,24770,592b67d47df28d595720a828c77c6894ae2c320d352b73cd06017853a3006bab,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/office.png,设备字模,29036,efa0a0b8172910e02e6673d73e7398ca38a8d39d94a299dd97996d4ceb7f9e2d,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/optic.png,设备字模,9588,8b10cbeb51c10ad658e5652281e9723e744502f7a6486b4f174cae21728bf71f,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/pavilion.png,设备字模,24609,47b5cc8b1c6c01039799bc9970213637df78bc5d79047fa3865aef812dc2d9dd,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/pserial.png,设备字模,14399,08bb98f9bb771ba97fb67743b56e91ccc478799a695a4348f3b407bc77831f70,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/pull.png,设备字模,15256,7ca3d017268b651611035824eb503d5e19d2650ceb2ea968d30faccb83f5be4d,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/quiet.png,设备字模,12825,68b1eed54c02b3d8d32b24c4531e8dfed43a1c7829198a78d1813f9d7dae1acb,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/range.png,设备字模,136921,b30c34ae8f15cbea770768d934273e2ee659cff6c6df06ce8d16c554526e688f,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/red.png,设备字模,10217,b43bbf245870c9de39eab5c10fc89fa55c7d0d4ebaed5a34ff6bc551b5279200,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/ruler.png,设备字模,18223,8ad54ef408c7d0bea853eaf0e9a54349462381382f143a87cd4a684ff55452c2,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/safe.png,设备字模,18887,86a04dd3d61a2ec99932568f539f34ef23b28952df59446c14d81ffa714f4697,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/service.png,设备字模,30205,312247502192e531858fa0fedf980d8ea3813fa3075b6d3b2f2e3dc1d1e08d3c,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/sh01.png,设备字模,12736,28811ccabfcece87a31269a62712fa3a02db0dfb1aba2f8261570effb6165519,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/sh02.png,设备字模,14075,0087b17fad20dd152a7a8e4293904d49bdf3c9d8ac0c3d5a5201975e3d5fede4,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/sh03.png,设备字模,13954,d8aee873122384732cf85a39408e6a88c2a59b6c7898d2e198e62cb3ebcbb4de,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/sheet.png,设备字模,15146,9176fb5bdef627e5a38127442f946bd8b05d6eebbf5cf6ef9e21468d6743da0f,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/shop.png,设备字模,23588,2dff63d3fc982747edbccd8ee7506c88ddbffd92d10a3003a49c5ee806267ca5,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/star.png,设备字模,6631,78584697ff7cad911fb8f081a597ac6619dbfa0212b6e52db8536ea5ca02d838,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/switch.png,设备字模,12832,72a06b110da692e3e3fb0e52e15da62c4069218a336a84f537124a0e34771abf,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/talk.png,设备字模,10634,a77cc693861817c398f7a9745e084db4ddef397e4be59cb68032cd5218573f7b,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/trace.png,设备字模,13765,b868d850ad871402684f27e9c609572df99a82e68b512351147ed100cce2aa66,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/track.png,设备字模,10718,61d475796613d4111c7b2560b71f9a7e850f6a77c39b67ead8219032dfce1b3f,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/trans.png,设备字模,23759,5076f18a45fda5be4f0868e6256a1c54325b35337be1304b279950738102a620,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/trunk.png,设备字模,19326,d5276d6bf70d6defa2edef3d14d4acdcf9db3f6eba15a146bc041916952ecce2,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/watch.png,设备字模,24685,ce91b7a7eba4a9b056bbad11b51dc36001eb0825845b5257ee34d8c4d75408e5,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/weight.png,设备字模,8870,56907a689015be563dc370cee1da292e97bf4a27b386dae7e6e2034415165c47,CC BY-NC-SA 4.0
+创作资料/刻字/设备字模/zenith.png,设备字模,27376,d8898ba1970ef1c8514106ac74a1b9a6d9f2a763b1cd02dc2d26d14185507502,CC BY-NC-SA 4.0
+创作资料/刻字/说明.html,网页与数据,1470,c0f69ca35bde6a8f02130cc1032448e27caa8420fa89708e27cd9bda16fc7c08,模板或程序 MIT，创作内容 CC BY-NC-SA 4.0，原素材依各自许可
+创作资料/刻字/说明.md,设备字模,715,8d3da2aec3192455dce7ffe02e07dcd17bf090f6c5698d918bda130b83e50fd3,CC BY-NC-SA 4.0
+创作资料/剧情分镜.html,网页与数据,14412,78eb6eea51640f35ea5d5ba34196c4b060ad1cb05d97cb460f189ea32daf860f,模板或程序 MIT，创作内容 CC BY-NC-SA 4.0，原素材依各自许可
+创作资料/剧情分镜.md,创作与说明,13298,9b5744632e9dddd2b22b1fed9314a59cdaeff5b9860712d39d683610a3ac6501,原创部分 CC BY-NC-SA 4.0，第三方部分及标识使用见 LICENSE.md
+创作资料/字幕/定剪对白.csv,对白与字幕,4310,75675151cef339660494ab9f5aca739e61f0745513dcf47947e8806784e8e3c3,CC BY-NC-SA 4.0
+创作资料/字幕/明晦·天倾之变.en-SDH.srt,对白与字幕,6772,073561d09fe8e1a5d65ab546239fe67becdc7baec57b4558195cb51b69bbf0f5,CC BY-NC-SA 4.0
+创作资料/字幕/明晦·天倾之变.en-SDH.vtt,对白与字幕,6780,585fe70c92eb86ab057dbf65ce2511647f2bd443172c0d9471b480e5c52d4c08,CC BY-NC-SA 4.0
+创作资料/字幕/明晦·天倾之变.en.srt,对白与字幕,3965,6114872ecb2f00db1197b6847eb4a02a06c3b2f458ef320ff28640d06798d771,CC BY-NC-SA 4.0
+创作资料/字幕/明晦·天倾之变.en.vtt,对白与字幕,3973,fb1b1dc69a71dbda4692051be1d37e0ae975242e04e7ff5c0a44e9237d8e8756,CC BY-NC-SA 4.0
+创作资料/字幕/明晦·天倾之变.zh-Hans.ass,对白与字幕,4064,416d87ad67fb0af135e37aa310467c7a0fbc4d8ec4bbcf2c80039f8183a251c0,CC BY-NC-SA 4.0
+创作资料/字幕/明晦·天倾之变.zh-Hans.srt,对白与字幕,2774,73e87ca58b93cd16af95a7a07fa9e5b2d44722cb85540ee35fa40467e2133c6c,CC BY-NC-SA 4.0
+创作资料/字幕/明晦·天倾之变.zh-Hans.vtt,对白与字幕,2782,c80f0421e450a744f7b2f4c1f13d041fd89aecbb070b0515fa3c4b0c9a931694,CC BY-NC-SA 4.0
+创作资料/字幕/明晦·天倾之变.zh-SDH.srt,对白与字幕,6321,887e2db161cda926da3d6cb3c888f9da7d85203fc4605b5e162992eaf02d965d,CC BY-NC-SA 4.0
+创作资料/字幕/明晦·天倾之变.zh-SDH.vtt,对白与字幕,6329,e46e8cbec0be718417805ddf0c00bf6e7424e449e53135b01cd698e994cb1272,CC BY-NC-SA 4.0
+创作资料/字幕/明晦·天倾之变.zh-en.ass,对白与字幕,6817,e3c63ae68bc4d8f9e12fa52f74462c8f2e954ee03eebd650114a51ef6d9ea4a5,CC BY-NC-SA 4.0
+创作资料/字幕/明晦·天倾之变.zh-en.srt,对白与字幕,4969,3bbf8afdf25054c8f1d2dd59b8f76efa0cc47610a6407ada0406ec65ee577db4,CC BY-NC-SA 4.0
+创作资料/字幕/明晦·天倾之变.zh-en.vtt,对白与字幕,4977,79d3d4062cb1d359f782484a74c1cb855697a107d9b9f3da0a42635aed4f8ce2,CC BY-NC-SA 4.0
+创作资料/对白与场面调度.html,网页与数据,5732,9fcf3abad6832e5d84e1872e929dca7763ee636c91b003391e996d5baea39726,模板或程序 MIT，创作内容 CC BY-NC-SA 4.0，原素材依各自许可
+创作资料/对白与场面调度.md,创作与说明,4254,437fba33f50d36f356b92ef8accdaee1652830e4e3a4d9a9f0f4299831a63d2b,原创部分 CC BY-NC-SA 4.0，第三方部分及标识使用见 LICENSE.md
+创作资料/影片资料.html,网页与数据,2517,6f39d539f434cad1ee3f9a41b23a5b56968a1bb2e4cfa01d16923358cbda89be,模板或程序 MIT，创作内容 CC BY-NC-SA 4.0，原素材依各自许可
+创作资料/影片资料.md,创作与说明,1463,1e91aa3f832c9b7a6347c9370d53ebd77dde15ea4c658c11a8b3c45764f2f54a,原创部分 CC BY-NC-SA 4.0，第三方部分及标识使用见 LICENSE.md
+创作资料/本章概要.html,网页与数据,3293,0686fb31cd9ad54fe731aa28ae35589c4657ef285effe4545ce4df6e9300f947,模板或程序 MIT，创作内容 CC BY-NC-SA 4.0，原素材依各自许可
+创作资料/本章概要.md,创作与说明,2379,7607aad07fb0d8e3b926592c21a63a1c4909c6b7b795658b8aa9aad285988196,原创部分 CC BY-NC-SA 4.0，第三方部分及标识使用见 LICENSE.md
+创作资料/白模与渲染.html,网页与数据,8605,1375e4abe8aeba18c9b5cc404f93c52307b6b6543ab491965e55b0d28cce2adb,模板或程序 MIT，创作内容 CC BY-NC-SA 4.0，原素材依各自许可
+创作资料/白模与渲染.md,创作与说明,5577,57e3d6fe2831f9d9563acee0e4d5f3b5c1127c3859d1543c66d3fc836f7e0b3d,原创部分 CC BY-NC-SA 4.0，第三方部分及标识使用见 LICENSE.md
+创作资料/章节.csv,索引与校验,408,785138a0379a4b350d61a6590bc3a4d504f8bae28c4c4278403009837e2db1ca,原创部分 CC BY-NC-SA 4.0，第三方部分及标识使用见 LICENSE.md
+创作资料/设定/人物与服饰.html,网页与数据,2514,83e99ea5583bd50ad7b8db5e5a92b81411f7d14071361982c741cbd4b7d4c492,模板或程序 MIT，创作内容 CC BY-NC-SA 4.0，原素材依各自许可
+创作资料/设定/人物与服饰.md,创作与说明,1462,ff5da49132e1b4891a216b990d4d9113b0ac37e7552cccec8589a648126107c2,原创部分 CC BY-NC-SA 4.0，第三方部分及标识使用见 LICENSE.md
+创作资料/设定/器物与符号.html,网页与数据,3874,d7d251b82ab0834d83fd0106c7950f9a2db50eab99759cfe79cbcbe195324405,模板或程序 MIT，创作内容 CC BY-NC-SA 4.0，原素材依各自许可
+创作资料/设定/器物与符号.md,创作与说明,2312,c13daff947e0cb21948010cad65f3517b6a248f0c20c8f72bd8081a090e25d87,原创部分 CC BY-NC-SA 4.0，第三方部分及标识使用见 LICENSE.md
+创作资料/设定/美术设定.html,网页与数据,3606,8584fe5c46712e8192e000fffc1cc8ba25297f6989809a754230ceaa0054244a,模板或程序 MIT，创作内容 CC BY-NC-SA 4.0，原素材依各自许可
+创作资料/设定/美术设定.md,创作与说明,2489,09c6f6f5be5b7e6d5cb7752cc3d666b16cf0b2458266c08f250f79c18006b24e,原创部分 CC BY-NC-SA 4.0，第三方部分及标识使用见 LICENSE.md
+创作资料/镜头分段.html,网页与数据,16108,89547b73a2b0e8015a4ea0cfa5e4cf36536084dbf9139d95d483e61a70392811,模板或程序 MIT，创作内容 CC BY-NC-SA 4.0，原素材依各自许可
+创作资料/镜头分段.md,创作与说明,8056,908550b4d631c38a24d61b551f9838825748a6cca6d66b30e3dfe2e52bf838cb,原创部分 CC BY-NC-SA 4.0，第三方部分及标识使用见 LICENSE.md
+创作资料/镜头表.csv,索引与校验,5654,f17ecc5832a30d1547b8108f8536eb4dc427ee1c1f182c3040ebaf542cbaf9d7,原创部分 CC BY-NC-SA 4.0，第三方部分及标识使用见 LICENSE.md
+工具/刻字导出.py,程序与代码许可,2200,fadb22d6253b4941d8ad98595047dcf2eb6ee4f3c397c7e48e14fa89cd417173,MIT
+工具/校验.py,程序与代码许可,2144,fb3447d081f6fd764becae139e37e59a5b5409c75fbfd782be2429129c3047e8,MIT
+工具/生成阅读页.cjs,程序与代码许可,2175,038b218d3910d539dfc66f8b10518284aea6a8527fecfbb5f0abd3f4c1aa21d0,MIT
